@@ -54,11 +54,12 @@ button{font-family:inherit}
 .header-inner{display:flex;align-items:center;gap:16px;padding:12px 20px;max-width:var(--maxw);margin:0 auto}
 .brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
 .brand img{height:40px;width:auto;flex:none}
+.brand>span{min-width:0;overflow:hidden}
 .brand-name{
-  font-weight:800;color:var(--navy);line-height:1.1;font-size:15px;letter-spacing:.2px;
+  display:block;font-weight:800;color:var(--navy);line-height:1.1;font-size:15px;letter-spacing:.2px;
   white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
 }
-.brand-tag{display:block;font-weight:400;color:var(--muted);font-size:11px;white-space:nowrap}
+.brand-tag{display:block;font-weight:400;color:var(--muted);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand:hover{text-decoration:none}
 .desktop-nav{display:none}
 .header-actions{display:flex;align-items:center;gap:10px}
@@ -323,9 +324,10 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--link);outline-offs
   .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
   .footer-bottom{flex-direction:row;align-items:center;justify-content:space-between}
 }
-@media (min-width:1000px){
+@media (min-width:1140px){
   .menu-toggle{display:none}
   .fab-mobile{display:none}
+  .brand-tag{display:none}
   .desktop-nav{display:flex;gap:4px;flex:none}
   .desktop-nav a{
     padding:10px 12px;border-radius:999px;color:var(--navy);font-weight:700;font-size:14px;white-space:nowrap;
@@ -345,6 +347,23 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--link);outline-offs
 }
 @media (min-width:1180px){
   .hero h1{font-size:46px}
+}
+
+/* ---------- Phones / small tablets ---------- */
+@media (max-width:639px){
+  /* prevent long button labels from overflowing the screen */
+  .btn{white-space:normal}
+  .cta-band{flex-direction:column!important;align-items:stretch!important}
+  .cta-band .btn{width:100%;text-align:center}
+
+  /* center an odd last card instead of leaving it stuck to the left */
+  .grid-5>*:last-child:nth-child(odd){
+    grid-column:1 / -1;max-width:calc(50% - 8px);margin:0 auto;
+  }
+
+  /* CHP flow diagram: stack steps vertically with a down-arrow, centered */
+  .flow-row{flex-direction:column;align-items:center}
+  .flow-row .flow-arrow{transform:rotate(90deg);margin:-4px 0}
 }
 </style>
 </head>
