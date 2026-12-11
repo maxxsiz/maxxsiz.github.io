@@ -289,8 +289,8 @@ details.ref .ref-body{padding-bottom:14px;overflow-x:auto}
 .site-footer p{color:#a9c0d4;font-size:13.5px}
 .footer-col h4{color:#fff;font-size:13px;text-transform:uppercase;letter-spacing:.05em;margin:0 0 12px}
 .footer-col ul{list-style:none;margin:0;padding:0}
-.footer-col li{margin-bottom:9px}
-.footer-col a{color:#cfe0ee;font-size:14px}
+.footer-col li{margin-bottom:9px;font-size:13.5px;color:#cfe0ee}
+.footer-col a{color:#cfe0ee}
 .footer-col a:hover{color:#fff}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:18px;
   display:flex;flex-direction:column;gap:8px;font-size:12.5px;color:#9db6cc}
@@ -460,8 +460,7 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--link);outline-offs
         <h4 data-i18n="footerContactHead">Контакти</h4>
         <ul>
           <li><a href="mailto:ukrtekhpromenergy.office@gmail.com">ukrtekhpromenergy.office@gmail.com</a></li>
-          <li><span data-i18n="footerCity">Київ, Україна</span></li>
-          <li><span data-i18n="footerAddr">вул. Івана Виговського, 10Л/73</span></li>
+          <li><a href="tel:+380674454411" data-i18n="footerPhone">067 445 44 11</a></li>
           <li><span>EDRPOU 46248141</span></li>
         </ul>
       </div>
@@ -553,8 +552,7 @@ var T = {
     footerCompanyHead: "Компанія",
     footerContactHead: "Контакти",
     footerAbout: "Ремонт і постачання трансформаторів, компресорних агрегатів та когенераційних установок. Запасні частини для газових двигунів.",
-    footerCity: "Київ, Україна",
-    footerAddr: "вул. Івана Виговського, 10Л/73",
+    footerPhone: "067 445 44 11",
     copyright: "© 2026 ТОВ «УКРТЕХПРОМЕНЕРДЖІ». Усі права захищені.",
 
     home: {
@@ -756,8 +754,7 @@ var T = {
       h1: "Розкажіть про ваше завдання",
       lead: "Фото таблички та паспорт допоможуть точніше визначити потребу.",
       companyName: "ТОВ «УКРТЕХПРОМЕНЕРДЖІ»",
-      addr1: "Україна, 04136, м. Київ",
-      addr2: "вул. Івана Виговського, 10Л/73",
+      phone: "067 445 44 11",
       edrpou: "ЄДРПОУ 46248141",
       email: "ukrtekhpromenergy.office@gmail.com",
       refHead: "Довідка: технічні параметри за напрямом",
@@ -849,8 +846,7 @@ T.en = {
   footerCompanyHead: "Company",
   footerContactHead: "Contact",
   footerAbout: "Repair and supply of transformers, compressor packages and CHP units. Spare parts for gas engines.",
-  footerCity: "Kyiv, Ukraine",
-  footerAddr: "10L/73 Ivana Vyhovskoho Street",
+  footerPhone: "067 445 44 11",
   copyright: "© 2026 UKRTEKHPROMENERGY LLC. All rights reserved.",
 
   home: {
@@ -1052,8 +1048,7 @@ T.en = {
     h1: "Tell us what you need",
     lead: "A nameplate photo and datasheet help us assess your requirements.",
     companyName: "UKRTEKHPROMENERGY LLC",
-    addr1: "10L/73 Ivana Vyhovskoho Street",
-    addr2: "Kyiv, 04136, Ukraine",
+    phone: "067 445 44 11",
     edrpou: "EDRPOU code 46248141",
     email: "ukrtekhpromenergy.office@gmail.com",
     refHead: "Reference: technical parameters by category",
@@ -1416,7 +1411,7 @@ function pageContact(){
       '<div class="contact-side">'+
         '<div class="card">'+
           '<h3>'+esc(c.companyName)+'</h3>'+
-          '<p class="addr">'+esc(c.addr1)+'<br>'+esc(c.addr2)+'</p>'+
+          '<p class="addr"><a href="tel:+380674454411">'+esc(c.phone)+'</a></p>'+
           '<p class="addr"><strong>'+esc(c.edrpou)+'</strong></p>'+
           '<p class="addr"><a href="mailto:'+c.email+'">'+esc(c.email)+'</a></p>'+
         '</div>'+
@@ -1516,8 +1511,6 @@ function resolveKey(key){
   if(key === 'footerCompanyHead') return top.footerCompanyHead;
   if(key === 'footerContactHead') return top.footerContactHead;
   if(key === 'footerAbout') return top.footerAbout;
-  if(key === 'footerCity') return top.footerCity;
-  if(key === 'footerAddr') return top.footerAddr;
   if(key === 'copyright') return top.copyright;
   if(key === 'privacyTitle') return top.privacyTitle;
   if(key === 'sendEnquiry') return top.common.sendEnquiry;
