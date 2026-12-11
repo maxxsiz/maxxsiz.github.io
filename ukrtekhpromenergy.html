@@ -51,18 +51,18 @@ button{font-family:inherit}
   backdrop-filter:saturate(180%) blur(6px);
   border-bottom:1px solid var(--border);
 }
-.header-inner{display:flex;align-items:center;gap:16px;padding:12px 20px;max-width:var(--maxw);margin:0 auto}
-.brand{display:flex;align-items:center;gap:10px;flex:1;min-width:0}
+.header-inner{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:12px 20px;max-width:var(--maxw);margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;flex:0 0 auto}
 .brand img{height:40px;width:auto;flex:none}
-.brand>span{min-width:0;overflow:hidden}
+.brand>span{overflow:visible}
 .brand-name{
   display:block;font-weight:800;color:var(--navy);line-height:1.1;font-size:15px;letter-spacing:.2px;
-  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  white-space:nowrap;
 }
 .brand-tag{display:block;font-weight:400;color:var(--muted);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .brand:hover{text-decoration:none}
 .desktop-nav{display:none}
-.header-actions{display:flex;align-items:center;gap:10px}
+.header-actions{display:flex;align-items:center;gap:10px;margin-left:auto}
 .lang-switch{display:flex;border:1px solid var(--border);border-radius:999px;overflow:hidden;flex:none}
 .lang-switch button{
   border:0;background:transparent;padding:7px 11px;font-size:13px;font-weight:700;
@@ -332,7 +332,7 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--link);outline-offs
   .menu-toggle{display:none}
   .fab-mobile{display:none}
   .brand-tag{display:none}
-  .desktop-nav{display:flex;gap:4px;flex:none}
+  .desktop-nav{display:flex;flex-wrap:wrap;gap:4px;flex:0 1 auto;justify-content:flex-end}
   .desktop-nav a{
     padding:10px 12px;border-radius:999px;color:var(--navy);font-weight:700;font-size:14px;white-space:nowrap;
   }
@@ -374,8 +374,6 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--link);outline-offs
      cramming it into the top bar next to the name */
   .header-inner{gap:8px}
   .header-actions .lang-switch{display:none}
-  .header-actions{margin-left:auto}
-  .brand{flex:0 1 auto}
   .brand-tag{display:none}
   .brand-name{white-space:normal;line-height:1.2;overflow:visible;text-overflow:clip}
   .menu-toggle{width:38px;height:38px}
@@ -460,7 +458,7 @@ a:focus-visible, button:focus-visible{outline:3px solid var(--link);outline-offs
         <h4 data-i18n="footerContactHead">Контакти</h4>
         <ul>
           <li><a href="mailto:ukrtekhpromenergy.office@gmail.com">ukrtekhpromenergy.office@gmail.com</a></li>
-          <li><a href="tel:+380674454411" data-i18n="footerPhone">067 445 44 11</a></li>
+          <li><a href="tel:+380674454411" data-i18n="footerPhone">+38 067 445 44 11</a></li>
           <li><span>EDRPOU 46248141</span></li>
         </ul>
       </div>
@@ -552,7 +550,7 @@ var T = {
     footerCompanyHead: "Компанія",
     footerContactHead: "Контакти",
     footerAbout: "Ремонт і постачання трансформаторів, компресорних агрегатів та когенераційних установок. Запасні частини для газових двигунів.",
-    footerPhone: "067 445 44 11",
+    footerPhone: "+38 067 445 44 11",
     copyright: "© 2026 ТОВ «УКРТЕХПРОМЕНЕРДЖІ». Усі права захищені.",
 
     home: {
@@ -754,7 +752,7 @@ var T = {
       h1: "Розкажіть про ваше завдання",
       lead: "Фото таблички та паспорт допоможуть точніше визначити потребу.",
       companyName: "ТОВ «УКРТЕХПРОМЕНЕРДЖІ»",
-      phone: "067 445 44 11",
+      phone: "+38 067 445 44 11",
       edrpou: "ЄДРПОУ 46248141",
       email: "ukrtekhpromenergy.office@gmail.com",
       refHead: "Довідка: технічні параметри за напрямом",
@@ -846,7 +844,7 @@ T.en = {
   footerCompanyHead: "Company",
   footerContactHead: "Contact",
   footerAbout: "Repair and supply of transformers, compressor packages and CHP units. Spare parts for gas engines.",
-  footerPhone: "067 445 44 11",
+  footerPhone: "+38 067 445 44 11",
   copyright: "© 2026 UKRTEKHPROMENERGY LLC. All rights reserved.",
 
   home: {
@@ -1048,7 +1046,7 @@ T.en = {
     h1: "Tell us what you need",
     lead: "A nameplate photo and datasheet help us assess your requirements.",
     companyName: "UKRTEKHPROMENERGY LLC",
-    phone: "067 445 44 11",
+    phone: "+38 067 445 44 11",
     edrpou: "EDRPOU code 46248141",
     email: "ukrtekhpromenergy.office@gmail.com",
     refHead: "Reference: technical parameters by category",
